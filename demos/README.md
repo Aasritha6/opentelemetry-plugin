@@ -16,7 +16,7 @@ This is an example of distributed tracing with Jenkins based on:
 
 - [JCasC](https://jenkins.io/projects/jcasc/) to configure a local jenkins instance.
 - [JobDSL](https://github.com/jenkinsci/job-dsl-plugin/wiki) to configure the pipelines to test the steps.
-- [OpenTelemetry](https://github.com/jenkinsci/job-dsl-plugin/wiki) plugin to send traces :)
+- [OpenTelemetry](https://plugins.jenkins.io/opentelemetry/) plugin to send traces :)
 - [Maven](https://github.com/elastic/opentelemetry-maven-extension) to send traces for each maven goal.
 - [Ansible](https://github.com/ansible-collections/community.general/pull/3091) to send traces for each ansible task.
 - [Gradle](https://github.com/jkwatson/gradle-otel-tracing) to send traces for each gradle task.
